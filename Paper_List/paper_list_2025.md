@@ -42,23 +42,18 @@
 
   [2025]
 
-- **duan2025worldscore:** Duan, Haoyi, others.<br />
-  "A Unified Evaluation Benchmark for World Generation." arXiv preprint arXiv:2504.00983 (2025).
+- **duan2025worldscore:** Haoyi Duan, Hong-Xing Yu, Sirui Chen, Li Fei-Fei, Jiajun Wu.<br />
+  "WorldScore: A Unified Evaluation Benchmark for World Generation." 2025 IEEE/CVF International Conference on Computer Vision (ICCV) (2025).
 
   [2025]
 
-- **bansal2025videophy2:** Bansal, Hritik, others.<br />
-  "VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation." arXiv preprint arXiv:2503.06800 (2025).
+- **meng2024phygenbench:** Meng, Fanqing, others.<br />
+  "Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation." Proceedings of the 42nd International Conference on Machine Learning (ICML) (2025).
 
   [2025]
 
-- **motamed2025physicsiq:** Motamed, Saman, Culp, Laura, Swersky, Kevin, Jaini, Priyank, Geirhos, Robert.<br />
-  "Do generative video models understand physical principles?." arXiv preprint arXiv:2501.09038 (2025).
-
-  [2025]
-
-- **gu2025phyworldbench:** Gu, Jing, others.<br />
-  "PhyWorldBench: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models." arXiv preprint arXiv:2507.13428 (2025).
+- **bansal2024videophy:** Hritik Bansal, Zongyu Lin, Tianyi Xie, Zeshun Zong, Michal Yarom, Yonatan Bitton, Chenfanfu Jiang, Yizhou Sun, Kai-Wei Chang, Aditya Grover.<br />
+  "VideoPhy: Evaluating Physical Commonsense for Video Generation." International Conference on Learning Representations (ICLR) (2025).
 
   [2025]
 
@@ -68,12 +63,17 @@
   [2025]
 
 - **li2025worldmodelbench:** Li, Dacheng, others.<br />
-  "WorldModelBench: Judging Video Generation Models As World Models." arXiv preprint arXiv:2502.20694 (2025).
+  "WorldModelBench: Judging Video Generation Models As World Models." Advances in Neural Information Processing Systems 38 (NeurIPS) (2025).
 
   [2025]
 
 - **hu2025ewmbench:** Hu, Yue, others.<br />
   "EWMBench: Evaluating Scene, Motion, and Semantic Quality in Embodied World Models." arXiv preprint arXiv:2505.09694 (2025).
+
+  [2025]
+
+- **qin2024worldsimbench:** Qin, Yiran, others.<br />
+  "WorldSimBench: Towards Video Generation Models as World Simulators." Proceedings of the 42nd International Conference on Machine Learning (ICML) (2025).
 
   [2025]
 
@@ -88,12 +88,7 @@
   [2025]
 
 - **agibot2025world:** Bu, Qingwen, Cai, Jisong, Chen, Li, Cui, Xiuqi, Ding, Yan, Feng, Siyuan, Gao, Shenyuan, He, Xindong, Huang, Xu, Jiang, Shu, others.<br />
-  "AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems." arXiv preprint arXiv:2503.06669 (2025).
-
-  [2025]
-
-- **chen2025robotwin2:** Chen, Tianxing, Chen, Zanxin, Chen, Baijun, Cai, Zijian, Liu, Yibin, Li, Zixuan, Liang, Qiwei, Lin, Xianliang, Ge, Yiheng, Gu, Zhenyu, others.<br />
-  "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation." arXiv preprint arXiv:2506.18088 (2025).
+  "AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems." 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (2025).
 
   [2025]
 

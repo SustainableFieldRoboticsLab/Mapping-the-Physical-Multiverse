@@ -7,11 +7,6 @@
 
   [2019]
 
-- **yi2019clevrer:** Yi, Kexin, others.<br />
-  "CLEVRER: CoLlision Events for Video REpresentation and Reasoning." arXiv preprint arXiv:1910.01442 (2019).
-
-  [2019]
-
 - **janner2019mbpo:** Michael Janner, Justin Fu, Marvin Zhang, Sergey Levine.<br />
   "When to Trust Your Model: Model-Based Policy Optimization." Advances in Neural Information Processing Systems (2019).
 

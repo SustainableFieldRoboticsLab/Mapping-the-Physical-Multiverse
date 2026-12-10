@@ -54,15 +54,15 @@ If you find our work useful in your research, please consider citing:
 
 ### Follow-up Papers
 
-- [2026](Paper_List/paper_list_2026.md) — 26 papers
-- [2025](Paper_List/paper_list_2025.md) — 23 papers
-- [2024](Paper_List/paper_list_2024.md) — 16 papers
-- [2023](Paper_List/paper_list_2023.md) — 13 papers
-- [2022](Paper_List/paper_list_2022.md) — 12 papers
+- [2026](Paper_List/paper_list_2026.md) — 31 papers
+- [2025](Paper_List/paper_list_2025.md) — 22 papers
+- [2024](Paper_List/paper_list_2024.md) — 13 papers
+- [2023](Paper_List/paper_list_2023.md) — 12 papers
+- [2022](Paper_List/paper_list_2022.md) — 13 papers
 - [2021](Paper_List/paper_list_2021.md) — 11 papers
-- [2020](Paper_List/paper_list_2020.md) — 9 papers
-- [2019](Paper_List/paper_list_2019.md) — 8 papers
-- [2018](Paper_List/paper_list_2018.md) — 9 papers
+- [2020](Paper_List/paper_list_2020.md) — 10 papers
+- [2019](Paper_List/paper_list_2019.md) — 7 papers
+- [2018](Paper_List/paper_list_2018.md) — 8 papers
 - [2017](Paper_List/paper_list_2017.md) — 8 papers
 - [2016](Paper_List/paper_list_2016.md) — 1 paper
 - [2011](Paper_List/paper_list_2011.md) — 1 paper

@@ -23,7 +23,7 @@
   [2021]
 
 - **bear2021physion:** Bear, Daniel M., others.<br />
-  "Physion: Evaluating Physical Prediction from Vision in Humans and Machines." arXiv preprint arXiv:2106.08261 (2021).
+  "Physion: Evaluating Physical Prediction from Vision in Humans and Machines." Advances in Neural Information Processing Systems 34 (NeurIPS) (2021).
 
   [2021]
 
@@ -53,7 +53,7 @@
   [2021]
 
 - **szot2021habitat2:** Szot, Andrew, Clegg, Alex, Undersander, Eric, Wijmans, Erik, Zhao, Yili, Turner, John, Maestre, Noah, Mukadam, Mustafa, Chaplot, Devendra, Maksymets, Oleksandr, others.<br />
-  "Habitat 2.0: Training Home Assistants to Rearrange Their Habitat." arXiv preprint arXiv:2106.14405 (2021).
+  "Habitat 2.0: Training Home Assistants to Rearrange Their Habitat." Advances in Neural Information Processing Systems 34 (NeurIPS) (2021).
 
   [2021]
 

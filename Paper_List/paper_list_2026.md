@@ -23,17 +23,17 @@
   [2026]
 
 - **punamiya2026egoverse:** Punamiya, Ryan, Kareer, Simar, Liu, Zeyi, Citron, Josh, Qiu, Ri-Zhao, Cai, Xiongyi, Gavryushin, Alexey, Chen, Jiaqi, Liconti, Davide, Zhu, Lawrence Y, others.<br />
-  "Egoverse: An egocentric human dataset for robot learning from around the world." arXiv preprint arXiv:2604.07607 (2026).
+  "Egoverse: An egocentric human dataset for robot learning from around the world." Robotics: Science and Systems XXII (2026).
 
   [2026]
 
 - **bai2026egoactor:** Bai, Yu, Yu, MingMing, Li, Chaojie, Bai, Ziyi, Wang, Xinlong, Karlsson, B{\"o}rje F.<br />
-  "EgoActor: Grounding Task Planning into Spatial-aware Egocentric Actions for Humanoid Robots via Visual-Language Models." arXiv preprint arXiv:2602.04515 (2026).
+  "EgoActor: Grounding Task Planning into Spatial-aware Egocentric Actions for Humanoid Robots via Visual-Language Models." Findings of the Association for Computational Linguistics: EMNLP 2026 (2026).
 
   [2026]
 
 - **shi2026egohumanoid:** Shi, Modi, Peng, Shijia, Chen, Jin, Jiang, Haoran, Li, Tianyu, Huang, Di, Luo, Ping, Li, Hongyang, Chen, Li.<br />
-  "Egohumanoid: Unlocking in-the-wild loco-manipulation with robot-free egocentric demonstration." arXiv preprint arXiv:2602.10106 (2026).
+  "Unlocking In-the-Wild Loco-Manipulation with Robot-Free Egocentric Demonstration." Robotics: Science and Systems XXII (2026).
 
   [2026]
 
@@ -72,13 +72,33 @@
 
   [2026]
 
+- **huang2024vbenchpp:** Huang, Ziqi, others.<br />
+  "VBench++: Comprehensive and Versatile Benchmark Suite for Video Generative Models." IEEE Transactions on Pattern Analysis and Machine Intelligence (2026).
+
+  [2026]
+
+- **bansal2025videophy2:** Bansal, Hritik, others.<br />
+  "VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation." International Conference on Learning Representations (ICLR) (2026).
+
+  [2026]
+
+- **motamed2025physicsiq:** Saman Motamed, Laura Culp, Kevin Swersky, Priyank Jaini, Robert Geirhos.<br />
+  "Do generative video models understand physical principles?." 2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) (2026).
+
+  [2026]
+
 - **radsch2026physicsiqverified:** Rädsch, Tim, others.<br />
   "Physics-IQ Verified." arXiv preprint arXiv:2606.18943 (2026).
 
   [2026]
 
-- **upadhyay2026worldbench:** Upadhyay, Rishi, others.<br />
-  "WorldBench: Disambiguating Physics for Diagnostic Evaluation of World Models." arXiv preprint arXiv:2601.21282 (2026).
+- **gu2025phyworldbench:** Gu, Jing, others.<br />
+  "PhyWorldBench: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models." International Conference on Learning Representations (ICLR) (2026).
+
+  [2026]
+
+- **upadhyay2026worldbench:** Rishi Upadhyay, Howard Zhang, Jim Solomon, Ayush Agrawal, Yunhao Ba, Alex Wong, Celso M de Melo, Achuta Kadambi.<br />
+  "WorldBench: Benchmarking Physical Understanding of World Models by Isolating Physics Concepts." arXiv preprint arXiv:2601.21282 (2026).
 
   [2026]
 
@@ -88,7 +108,7 @@
   [2026]
 
 - **shang2026worldarena:** Shang, Yu, others.<br />
-  "WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models." arXiv preprint arXiv:2602.08971 (2026).
+  "WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models." AI Open (2026).
 
   [2026]
 
@@ -103,7 +123,7 @@
   [2026]
 
 - **liu2026kinebench:** Liu, Zeyu, others.<br />
-  "KineBench: Benchmarking Embodied World Models via IDM-Free Kinematic Grounding." arXiv preprint arXiv:2607.19876 (2026).
+  "KineBench: Benchmarking Embodied World Models via IDM-Free Kinematic Grounding." Computer Vision - ECCV 2026 (2026).
 
   [2026]
 
@@ -112,13 +132,18 @@
 
   [2026]
 
+- **chen2025robotwin2:** Chen, Tianxing, Chen, Zanxin, Chen, Baijun, Cai, Zijian, Liu, Yibin, Li, Zixuan, Liang, Qiwei, Lin, Xianliang, Ge, Yiheng, Gu, Zhenyu, others.<br />
+  "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation." Proceedings of the 43rd International Conference on Machine Learning (ICML) (2026).
+
+  [2026]
+
 - **shen2026world:** Shen, Qiuhong, Zhang, Shihua, Liao, Yue, Li, Qi, Tan, Zhenxiong, Wang, Shizun, Yan, Shuicheng, Wang, Xinchao.<br />
   "World Action Models: A Survey." arXiv preprint arXiv:2606.20781 (2026).
 
   [2026]
 
-- **zhang2026tutorial:** Zhang, Xiaoxiong, Zeng, Xiong, Zhang, Wei.<br />
-  "From World Models to World Action Models: A Concise Tutorial for Robotics." arXiv preprint arXiv:2607.00836 (2026).
+- **less2026world:** Less, Dream, More, Act.<br />
+  "World Action Models: A Survey." arXiv preprint arXiv:2606.20781 (2026).
 
   [2026]
 
@@ -127,8 +152,8 @@
 
   [2026]
 
-- **zhang2026world:** Zhang, Xiangcheng, Du, Yilun.<br />
-  "World action planner: Generalizable decision-making with action-conditioned world models." arXiv preprint arXiv:2607.27599 (2026).
+- **zhang2026world:** XiangCheng Zhang, Runhan Huang, Yilun Du.<br />
+  "World Action Planner: Generalizable Robot Decision-Making with Action-Conditioned World Models." CoRL 2026 Workshop on The Action Gap: Large Generative Models Learn Rich Knowledge (2026).
 
   [2026]
 

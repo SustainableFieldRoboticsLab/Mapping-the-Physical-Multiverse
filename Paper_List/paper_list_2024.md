@@ -23,27 +23,12 @@
   [2024]
 
 - **khazatsky2024droid:** Khazatsky, Alexander, Pertsch, Karl, Nair, Suraj, Balakrishna, Ashwin, Dasari, Sudeep, Karamcheti, Siddharth, Nasiriany, Soroush, Srirama, Mohan Kumar, Chen, Lawrence Yunliang, Ellis, Kirsty, others.<br />
-  "Droid: A large-scale in-the-wild robot manipulation dataset." arXiv preprint arXiv:2403.12945 (2024).
+  "Droid: A large-scale in-the-wild robot manipulation dataset." Robotics: Science and Systems XX (2024).
 
   [2024]
 
-- **huang2024vbenchpp:** Huang, Ziqi, others.<br />
-  "VBench++: Comprehensive and Versatile Benchmark Suite for Video Generative Models." arXiv preprint arXiv:2411.13503 (2024).
-
-  [2024]
-
-- **meng2024phygenbench:** Meng, Fanqing, others.<br />
-  "Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation." arXiv preprint arXiv:2410.05363 (2024).
-
-  [2024]
-
-- **bansal2024videophy:** Bansal, Hritik, others.<br />
-  "Evaluating Physical Commonsense for Video Generation." arXiv preprint arXiv:2406.03520 (2024).
-
-  [2024]
-
-- **qin2024worldsimbench:** Qin, Yiran, others.<br />
-  "WorldSimBench: Towards Video Generation Models as World Simulators." arXiv preprint arXiv:2410.18072 (2024).
+- **huang2023vbench:** Huang, Ziqi, others.<br />
+  "VBench: Comprehensive Benchmark Suite for Video Generative Models." 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) (2024).
 
   [2024]
 

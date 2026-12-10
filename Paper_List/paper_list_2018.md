@@ -7,11 +7,6 @@
 
   [2018]
 
-- **riochet2018intphys:** Riochet, Ronan, others.<br />
-  "IntPhys: A Framework and Benchmark for Visual Intuitive Physics Reasoning." arXiv preprint arXiv:1803.07616 (2018).
-
-  [2018]
-
 - **unterthiner2018fvd:** Unterthiner, Thomas, others.<br />
   "Towards Accurate Generative Models of Video: A New Metric and Challenges." arXiv preprint arXiv:1812.01717 (2018).
 

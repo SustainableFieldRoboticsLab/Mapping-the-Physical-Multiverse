@@ -13,17 +13,12 @@
   [2023]
 
 - **gu2023maniskill2:** Gu, Jiayuan, Xiang, Fanbo, Li, Xuanlin, Ling, Zhan, Liu, Xiqiang, Mu, Tongzhou, Tang, Yihe, Tao, Stone, Wei, Xinyue, Yao, Yunchao, others.<br />
-  "Maniskill2: A unified benchmark for generalizable manipulation skills." arXiv preprint arXiv:2302.04659 (2023).
+  "Maniskill2: A unified benchmark for generalizable manipulation skills." International Conference on Learning Representations (ICLR) (2023).
 
   [2023]
 
 - **liu2023libero:** Liu, Bo, Zhu, Yifeng, Gao, Chongkai, Feng, Yihao, Liu, Qiang, Zhu, Yuke, Stone, Peter.<br />
   "Libero: Benchmarking knowledge transfer for lifelong robot learning." Advances in Neural Information Processing Systems (2023).
-
-  [2023]
-
-- **huang2023vbench:** Huang, Ziqi, others.<br />
-  "VBench: Comprehensive Benchmark Suite for Video Generative Models." arXiv preprint arXiv:2311.17982 (2023).
 
   [2023]
 
@@ -48,7 +43,7 @@
   [2023]
 
 - **zhao2023aloha:** Zhao, Tony Z., Kumar, Vikash, Levine, Sergey, Finn, Chelsea.<br />
-  "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware." arXiv preprint arXiv:2304.13705 (2023).
+  "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware." Robotics: Science and Systems XIX (2023).
 
   [2023]
 

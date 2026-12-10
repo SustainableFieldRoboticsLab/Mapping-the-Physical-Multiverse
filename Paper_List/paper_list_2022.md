@@ -32,6 +32,11 @@
 
   [2022]
 
+- **riochet2018intphys:** Riochet, Ronan, others.<br />
+  "IntPhys 2019: A Benchmark for Visual Intuitive Physics Understanding." IEEE Transactions on Pattern Analysis and Machine Intelligence (2022).
+
+  [2022]
+
 - **yang2022touchgo:** Fengyu Yang, Chenyang Ma, Jiacheng Zhang, Jing Zhu, Wenzhen Yuan, Andrew Owens.<br />
   "Touch and Go: Learning from Human-Collected Vision and Touch." Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (2022).
 

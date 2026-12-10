@@ -12,6 +12,11 @@
 
   [2020]
 
+- **yi2019clevrer:** Yi, Kexin, others.<br />
+  "CLEVRER: CoLlision Events for Video REpresentation and Reasoning." International Conference on Learning Representations (ICLR) (2020).
+
+  [2020]
+
 - **yu2020mopo:** Tianhe Yu, Garrett Thomas, Lantao Yu, Stefano Ermon, James Zou, Sergey Levine, Chelsea Finn, Tengyu Ma.<br />
   "MOPO: Model-based Offline Policy Optimization." Advances in Neural Information Processing Systems (2020).
 
