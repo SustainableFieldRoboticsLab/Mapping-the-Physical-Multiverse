@@ -1,30 +1,31 @@
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-# Mapping the Physical Multiverse: A Taxonomy of Benchmarks and Datasets for World-Models and World-Action-Models in Embodied Physical Intelligence
+# Mapping the Physical Multiverse: A Taxonomy of Benchmarks and Datasets for World Models and World Action Models in Embodied Physical Intelligence
 
-**Ranjan Sapkota<sup>1\*†</sup>, Amgad Muneer<sup>2†</sup>, Konstantinos I. Roumeliotis<sup>3\*</sup>**
+**Ranjan Sapkota<sup>1\*†</sup>, Amgad Muneer<sup>2†</sup>, Konstantinos I. Roumeliotis<sup>3,4\*</sup>**
 
-<sup>1\*</sup>Cornell University, Ithaca, New York, USA.<br />
-<sup>2</sup>The University of Texas MD Anderson Cancer Center, Houston, Texas, USA.<br />
-<sup>3</sup>Department of Informatics and Telecommunications, University of the Peloponnese, Tripoli, Greece.
+<sup>1</sup>School of Mechanical, Industrial, and Manufacturing Engineering, Oregon State University, Corvallis, OR, USA.<br />
+<sup>2</sup>Department of Imaging Physics, The University of Texas MD Anderson Cancer Center, Houston, Texas, USA.<br />
+<sup>3</sup>Department of Management Science and Technology, University of the Peloponnese, Tripoli, Greece.<br />
+<sup>4</sup>Department of Informatics and Telecommunications, University of the Peloponnese, Tripoli, Greece.
 
-<sup>\*</sup>Corresponding author(s). E-mail(s): rs2672@cornell.edu, k.roumeliotis@uop.gr<br />
+<sup>\*</sup>Corresponding author(s). E-mail(s): sapkotar@oregonstate.edu, k.roumeliotis@uop.gr<br />
 <sup>†</sup>These authors contributed equally to this work.
 
 ![From perceptual representations to predictive and action-coupled embodied intelligence. The framework illustrates the progression from perception models through VLMs, VLAs, World Models, and World Action Models; contrasts direct action generation with future-conditioned decision-making; maps embodied datasets within the Physical Multiverse across action, temporal, and spatial axes; and highlights the perception-functionality gap from visual fidelity to physically consistent, causal, and functionally useful intelligence.](image.png)
 
 ## Abstract
 
-World models and world action models increasingly rely on multimodal information fusion for embodied prediction and decision-making, yet their progress depends on datasets that capture actionable physical experience and benchmarks that assess capabilities beyond visual realism. This survey develops the Physical Multiverse as a unified framework for examining these dependencies across robotics, autonomous driving, egocentric observation, and simulation. We distinguish world models from world action models through their coupling between predicted states and action generation, and organize datasets along three axes: action conditioning, temporal horizon, and spatial grounding. Extended descriptors capture sensing modalities, embodiment, provenance, and intervention availability, supporting a reproducible quantitative audit of dataset readiness. We organize benchmarks into four levels: perceptual fidelity, physical-state consistency, causal and counterfactual validity, and functional utility. A proposed controlled-intervention protocol separates branch prediction error from counterfactual effect agreement, while benchmark meta-evaluation examines whether reported scores support downstream capability claims. This integrated framework connects dataset properties to evaluation requirements, exposing where evidence remains insufficient for reliable planning and control. We conclude with a research agenda for physical foundation datasets and world action foundation models, emphasizing synchronized multimodal experience, verifiable interventions, and closed-loop evaluation as foundations for transferable and physically grounded embodied intelligence. The project resources are available at https://github.com/SustainableFieldRoboticsLab/Mapping-the-Physical-Multiverse.
+The transition from perceptual intelligence to predictive physical intelligence raises a fundamental question: what physical information must an embodied system acquire, integrate, and preserve to reliably anticipate the consequences of its actions? Despite rapid advances in world models (WMs) and world action models (WAMs), fragmented datasets and evaluation protocols obscure the relationships among multimodal information fusion, physical understanding, and downstream decision-making. This survey introduces the Physical Multiverse, a unified analytical framework connecting physical experience, predictive representations, and experimentally verifiable embodied capabilities. We distinguish observational WMs, action-conditioned WMs, cascaded world-action systems, and joint WAMs according to their predictive objectives, action coupling, and physical evidence requirements. We characterize 29 representative datasets and simulators across three complementary axes: action conditioning, temporal horizon, and spatial grounding. We further distinguish measurement-, representation-, dynamics-, and decision-level fusion and propose a quantitative readiness audit to assess the availability, alignment, and complementarity of physical evidence. An examination of 23 representative benchmarks identifies four evaluation dimensions encompassing perceptual fidelity, physical-state consistency, causal and counterfactual validity, and functional utility. To address the discrepancy between perceptual realism and physical reliability, we propose a controlled-intervention protocol that distinguishes individual prediction errors from errors in estimated intervention effects. We additionally formulate a six-component Physical Intelligence Profile for characterizing physical generalization, planning utility, and operational safety. Our synthesis identifies critical research priorities for physical foundation datasets and world action foundation models, emphasizing synchronized multimodal fusion, cross-embodiment transfer, verifiable interventions, and uncertainty-aware closed-loop evaluation. Project resources are available at https://github.com/SustainableFieldRoboticsLab/Mapping-the-Physical-Multiverse.
 
-**Keywords:** World models, World action models, Embodied AI, Physical AI, Action-conditioned prediction, Embodied datasets, World-model benchmarks, Physical reasoning
+**Keywords:** World models, World action models, Embodied AI, Physical AI, Multimodal information fusion, Embodied datasets, World-model benchmarks
 
 ## Citation
 
 If you find our work useful in your research, please consider citing:
 ```
 @misc{sapkota2026mapping,
-      title={Mapping the Physical Multiverse: A Taxonomy of Benchmarks and Datasets for World-Models and World-Action-Models in Embodied Physical Intelligence}, 
+      title={Mapping the Physical Multiverse: A Taxonomy of Benchmarks and Datasets for World Models and World Action Models in Embodied Physical Intelligence}, 
       author={Ranjan Sapkota and Amgad Muneer and Konstantinos I. Roumeliotis},
       year={2026},
       url={https://github.com/SustainableFieldRoboticsLab/Mapping-the-Physical-Multiverse}, 
